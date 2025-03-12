@@ -50,8 +50,23 @@ I still gotta implement / test all of these
     <td><code>rgb(146,125,162)</code></td>
   </tr>
   <tr>
-    <td>black</td>
+    <td>white</td>
+    <td><code>#e0e6f1</code></td>
+    <td><code>rgb(224,230,241)</code></td>
+  </tr>
+  <tr>
+    <td>light gray</td>
+    <td><code>#61657e</code></td>
+    <td><code>rgb(97,101,126)</code></td>
+  </tr>
+  <tr>
+    <td>gray</td>
     <td><code>#3c3f4f</code></td>
+    <td><code>rgb(60,63,49)</code></td>
+  </tr>
+  <tr>
+    <td>black</td>
+    <td><code>#282a33</code></td>
     <td><code>rgb(60,63,79)</code></td>
   </tr>
 </table>
