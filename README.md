@@ -40,8 +40,13 @@ I still gotta implement / test all of these
     <td><code>rgb(74,86,113)</code></td>
   </tr>
   <tr>
+    <td>light blue</td>
+    <td><code>#bcc8e2</code></td>
+    <td><code>rgb(191,194,223)</code></td>
+  </tr>
+  <tr>
     <td>lavendar</td>
-    <td><code>#bfc2df</code></td>
+    <td><code>#cfcaea</code></td>
     <td><code>rgb(191,194,223)</code></td>
   </tr>
   <tr>
