@@ -1,0 +1,57 @@
+{
+	description = "bluey colors";
+
+	inputs = {
+		nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
+	};
+
+	outputs = { nixpkgs, ... }: let
+		inherit (nixpkgs) lib;
+		inherit (lib) attrsets;
+
+		forAllSystems = let
+			recurse = list: function: if (builtins.length list) == 0
+				then {}
+				else attrsets.recursiveUpdate 
+					(list 
+						|> builtins.head 
+						|> function
+					)
+					(list
+						|> builtins.tail
+						|> (x: recurse 
+							x
+							function
+						)
+					);
+		in recurse
+			[	
+				"x86_64-linux"
+			];
+
+
+	in forAllSystems (system: let
+		pkgs = nixpkgs.legacyPackages.${system};
+
+	in {
+
+		packages.${system} = rec {
+			generate_readme = pkgs.python3Packages.buildPythonApplication {
+				pname = "generate_readme";
+				version = "0.0";
+
+				src = ./python/generate_readme;
+				
+				meta.mainProgram = "main.py";
+			};
+
+			default = generate_readme;
+		};
+
+		devShells.${system}.default = pkgs.mkShell {
+			buildInputs = with pkgs; [
+				python3
+			];
+		};
+	});
+}
