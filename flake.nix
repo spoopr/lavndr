@@ -29,8 +29,13 @@
 				"x86_64-linux"
 			];
 
+	in {
 
-	in forAllSystems (system: let
+		colors = ./colors.json 
+			|> builtins.readFile 
+			|> builtins.fromJSON;
+
+	} ++ (forAllSystems (system: let
 		pkgs = nixpkgs.legacyPackages.${system};
 
 	in {
@@ -53,5 +58,6 @@
 				python3
 			];
 		};
-	});
+	}
+	));
 }
