@@ -7,7 +7,14 @@
 
 	outputs = { nixpkgs, ... }: let
 		inherit (nixpkgs) lib;
-		inherit (lib) attrsets;
+		inherit (lib) 
+			attrsets
+			trivial;
+		inherit (import ./nix {
+			inherit lib;
+		})
+			hexToRGB
+			hexToRGBA;
 
 		forAllSystems = let
 			recurse = list: function: if (builtins.length list) == 0
@@ -24,6 +31,7 @@
 							function
 						)
 					);
+
 		in recurse
 			[	
 				"x86_64-linux"
@@ -33,9 +41,18 @@
 
 		colors = ./colors.json 
 			|> builtins.readFile 
-			|> builtins.fromJSON;
+			|> builtins.fromJSON
+			|> attrsets.mapAttrs (name: hex: {
+				hex = hex;
+				hexa = alpha: alpha
+					|> trivial.toHexString
+					|> (x: hex + x);
 
-	} ++ (forAllSystems (system: let
+				rgb = hexToRGB hex;
+				rgba = hexToRGBA hex;
+			});
+
+	} // (forAllSystems (system: let
 		pkgs = nixpkgs.legacyPackages.${system};
 
 	in {
