@@ -44,6 +44,7 @@
 			|> builtins.fromJSON
 			|> attrsets.mapAttrs (name: hex: {
 				hex = hex;
+				hexNoHash = builtins.substring 1 (-1) hex;
 				hexa = alpha: alpha
 					|> trivial.toHexString
 					|> (x: hex + x);
