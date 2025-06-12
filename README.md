@@ -16,6 +16,6 @@ I still gotta implement / test all of these
 | `lavendar`   | `#cfcaea` | `rgb(207,202,234)` |
 | `purple`     | `#927da2` | `rgb(146,125,162)` |
 | `white`      | `#e0e6f1` | `rgb(224,230,241)` |
-| `light gray` | `#61657e` | `rgb(97,101,126)`  |
-| `gray`       | `#3c3f4f` | `rgb(60,63,79)`    |
-| `black`      | `#282a33` | `rgb(40,42,51)`    |
+| `light gray` | `#696c81` | `rgb(105,108,129)` |
+| `gray`       | `#131417` | `rgb(19,20,23)`    |
+| `black`      | `#0d0e0e` | `rgb(13,14,14)`    |
