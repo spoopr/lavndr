@@ -8,7 +8,7 @@ guess my favorite color.
 Credit where credit's due, when I initially started using color palettes, I first started with the all so (in)famous [catppuccin's](https://github.com/catppuccin/catppuccin) macchiato palette.
 And it was pretty good. I was happy with it for a while, but after a few months, I started to get tired of the "reddishy" tint a lot of the colors had, especially the darker base colors.
 
-Coincidentally, around this time I stumbled across a screenshot of [nuxshed's dotfiles](https://github.com/nuxshed/dotfiles/), specifically the [hydrangea colorscheme](https://github.com/nuxhsed/dotfiles/wiki/hydrangea).
+Coincidentally, around this time I stumbled across a screenshot of [nuxshed's dotfiles](https://github.com/nuxshed/dotfiles/), specifically the [hydrangea colorscheme](https://github.com/nuxshed/dotfiles/wiki/hydrangea).
 
 I really liked the both of them, but neither of them were what I was looking for. So, I decided to make my own, somewhere inbetweeen the two.
 
