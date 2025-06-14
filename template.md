@@ -25,7 +25,6 @@ That aside, `colors.json` serves as the one source of truth for this entire repo
 
 `flake.nix` outputs `colors`, where `colors.${color}` is a attrset of different formats for the chosen `color`. 
 See [Colors](#colors) for the options.
-
 Each `colors.${color}` has the attributes:
 
 ### `hex`
@@ -77,7 +76,7 @@ Returns:
 ```
 
 
-<br / >
+<br />
 
 
 ## Colors
