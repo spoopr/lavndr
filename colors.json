@@ -2,15 +2,16 @@
     "red": "#a86878",
     "orange": "#b49381",
     "yellow": "#ded3bc",
-    "green": "#879a95",
+    "green": "#89a79f",
     "teal": "#7ba9b0",
-    "blue": "#4a5671",
+    "blue": "#5a698a",
     "light_blue": "#bcc8e2",
     "lavendar": "#cfcaea",
-    "purple": "#927da2",
+    "purple": "#ad8ec4",
     "white": "#e0e6f1",
     "light_gray": "#696c81",
     "gray": "#131417",
+    "dark_gray": "#0f1115",
     "black": "#0d0e0e"
 }
 
